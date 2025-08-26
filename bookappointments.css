@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+header {
+    margin-bottom: 40px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 15px 20px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.back-button {
+    display: flex;
+    align-items: center;
+    background-color: #f0f5ff;
+    color: #16a085;
+    padding: 8px 15px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(44, 123, 229, 0.1);
+    position: absolute;
+    left: 0;
+}
+
+.back-button i {
+margin-right: 6px;
+}
+
+.back-button:hover {
+background-color: #16a085;
+color: white;
+transform: translateY(-2px);
+box-shadow: 0 4px 8px rgba(44, 123, 229, 0.2);
+}
+
+h1 {
+color: #16a085;
+margin: 0 auto;
+font-size: 28px;
+text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+.doctor-card {
+    background: white;
+    padding: 15px;
+    margin: 10px auto;
+    width: 50%;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px gray;
+    text-align: center;
+}
+.doctor-card img {
+    width: 100px;
+    border-radius: 50%;
+}
+.form-container {
+    background: white;
+    padding: 20px;
+    width: 50%;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px gray;
+}
+label, input, select {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+.radio-group {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+.radio-group label {
+    display: inline;
+    width: auto;
+    margin: 0 15px 0 5px;
+}
+.radio-group input {
+    display: inline;
+    width: auto;
+    margin: 0;
+}
+button {
+    background: green;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background: #ddd;
+}
+.message {
+    text-align: center;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}

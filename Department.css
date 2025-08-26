@@ -1,0 +1,229 @@
+/* General Layout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7fd;
+    color: #16a085;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+header {
+    margin-bottom: 40px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 15px 20px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+h1 {
+    color: #16a085;
+    margin: 0 auto;
+    font-size: 28px;
+    text-align: center;
+}
+
+.back-button {
+    display: flex;
+    align-items: center;
+    background-color: #f0f5ff;
+    color: #16a085;
+    padding: 8px 15px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(44, 123, 229, 0.1);
+    position: absolute;
+    left: 0;
+}
+
+.back-button i {
+    margin-right: 6px;
+}
+
+.back-button:hover {
+    background-color: #16a085;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(44, 123, 229, 0.2);
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #16a085;
+}
+
+section {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    margin: 12px;
+    width: calc(50% - 24px);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+    section {
+        width: 100%;
+    }
+    
+    .header-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .back-button {
+        position: static;
+        margin-bottom: 10px;
+    }
+    
+    h1 {
+        font-size: 22px;
+    }
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.department-icon {
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f7f9ff;
+    width: 150px;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+section:hover img {
+    transform: scale(1.1);
+}
+
+.department-content {
+    padding: 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+h2 {
+    color: #16a085;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+p {
+    margin-bottom: 16px;
+    color: #555;
+    font-size: 15px;
+}
+
+.learn-more {
+    color: #16a085;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: auto;
+    margin-bottom: 15px;
+    display: inline-block;
+    transition: color 0.3s;
+}
+
+.learn-more:hover {
+    color: #16a085;
+    text-decoration: underline;
+}
+
+.book-button {
+    background-color: #16a085;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+    align-self: flex-start;
+    box-shadow: 0 4px 8px rgba(44, 123, 229, 0.2);
+}
+
+.book-button:hover {
+    background-color: #16a085;
+    box-shadow: 0 6px 12px rgba(44, 123, 229, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding-top: 60px;
+    backdrop-filter: blur(3px);
+}
+
+.modal-content {
+    background-color: #16a085;
+    margin: 5% auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    width: 80%;
+    max-width: 500px;
+    animation: modalFade 0.3s ease-in-out;
+}
+
+@keyframes modalFade {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #16a085;
+}
